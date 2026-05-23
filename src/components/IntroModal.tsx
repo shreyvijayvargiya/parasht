@@ -111,6 +111,9 @@ export default function IntroModal({ onClose, themeMode }: IntroModalProps) {
         {/* Footer actions */}
         <div className={`p-4 border-t flex items-center justify-end shrink-0
           ${isDark ? 'bg-black/40 border-white/10' : 'bg-neutral-50 border-black/10'}`}>
+            <div className="p-4 text-xs text-center">
+              {isDark ? <p className="text-slate-200">Developed by <a href="www.ihatereading.com" target="_blank" rel="noopener noreferrer" className="text-gold-450">iHateReading</a></p> : <p className="text-slate-600">Developed by <a href="www.ihatereading.com" target="_blank" rel="noopener noreferrer" className="text-gold-600">iHateReading</a></p>}
+            </div>
           <button
             onClick={onClose}
             className="px-5 py-2 font-sans text-[9px]  tracking-wider font-bold bg-gold-450 hover:bg-gold-500 text-black rounded transition-all cursor-pointer shadow-sm"

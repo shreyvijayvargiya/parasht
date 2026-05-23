@@ -115,6 +115,75 @@ export const BATTLES_DATA: Battle[] = [
     weaponsUsed: ['Delhi light cavalry', 'Recurved composite bows', 'Kila trenches'],
     monumentName: 'Siri Fort Walls & Amroha Plains'
   },
+  {
+    id: 'siege_of_ranthambore_1301',
+    name: 'Siege of Ranthambore',
+    year: 1301,
+    category: 'turks',
+    location: 'Ranthambore Fort, Sawai Madhopur, Rajasthan',
+    lat: 26.0172,
+    lon: 76.3936,
+    indianForces: 'Chauhan Kingdom of Ranthambore (Hammiradeva)',
+    invadingForces: 'Delhi Sultanate (Alauddin Khilji)',
+    outcome: 'Delhi Sultanate victory; fall of Ranthambore',
+    outcomeType: 'invader',
+    description: 'Alauddin Khilji marched south to crush the powerful Chauhan fortress of Ranthambore, one of the last major Rajput strongholds blocking Delhi\'s expansion into Rajasthan. Hammiradeva defended the hill fort for months before a traitor opened a postern gate.',
+    historicalSignificance: 'Opened the Delhi Sultanate\'s path into Rajputana and foreshadowed the later sieges of Chittorgarh and other Mewar fortresses.',
+    keyFigures: [
+      { name: 'Hammiradeva', role: 'indian', description: 'The Chauhan ruler of Ranthambore who fought a prolonged siege and chose death over submission.' },
+      { name: 'Alauddin Khilji', role: 'invader', description: 'Sultan of Delhi who systematically reduced Rajasthan\'s great hill forts through siege warfare.' }
+    ],
+    aftermath: 'Ranthambore fell after internal betrayal. Alauddin consolidated control over eastern Rajasthan and turned his attention toward the even greater prize of Chittorgarh.',
+    weaponsUsed: ['Siege towers', 'Catapults', 'Mining under fort walls', 'Delhi war elephants'],
+    monumentName: 'Ranthambore Fort & Hammir Palace Ruins'
+  },
+  {
+    id: 'siege_of_chittorgarh_1303',
+    name: 'Siege of Chittorgarh (1303)',
+    year: 1303,
+    category: 'turks',
+    location: 'Chittorgarh Fort, Rajasthan',
+    lat: 24.8887,
+    lon: 74.6269,
+    indianForces: 'Kingdom of Mewar (Rawal Ratan Singh)',
+    invadingForces: 'Delhi Sultanate (Alauddin Khilji)',
+    outcome: 'Delhi Sultanate victory; first sack of Chittor',
+    outcomeType: 'invader',
+    description: 'Alauddin Khilji laid siege to the impregnable Chittorgarh Fort, the capital of Mewar. After a brutal eight-month siege, Rawal Ratan Singh was killed in combat and the women of the fort performed jauhar before the final assault.',
+    historicalSignificance: 'The first catastrophic fall of Chittorgarh became one of the defining martyrdom narratives of Rajput history, immortalized in the legend of Rani Padmini and repeated jauhar traditions.',
+    keyFigures: [
+      { name: 'Rawal Ratan Singh', role: 'indian', description: 'The Sisodia ruler of Mewar who fell defending Chittor against overwhelming Delhi Sultanate forces.' },
+      { name: 'Rani Padmini', role: 'indian', description: 'Legendary queen of Mewar whose jauhar became a symbol of Rajput honor and resistance.' },
+      { name: 'Alauddin Khilji', role: 'invader', description: 'Delhi Sultan who captured Chittor after one of the longest and bloodiest sieges of medieval India.' }
+    ],
+    aftermath: 'Chittorgarh was sacked and occupied. Mewar shifted its capital temporarily, but the memory of 1303 fueled centuries of renewed resistance against Turkic and later Mughal rule.',
+    weaponsUsed: ['Siege engines', 'Naphtha fire pots', 'Heavy cavalry charges', 'Fortification scaling ladders'],
+    monumentName: 'Chittorgarh Fort, Vijay Stambh & Padmini Palace',
+    readMoreUrl: 'https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1303)'
+  },
+  {
+    id: 'siege_of_chittorgarh_1535',
+    name: 'Siege of Chittorgarh (1535)',
+    year: 1535,
+    category: 'turks',
+    location: 'Chittorgarh Fort, Rajasthan',
+    lat: 24.8870,
+    lon: 74.6280,
+    indianForces: 'Kingdom of Mewar (Rani Karnavati & Vikramaditya Singh)',
+    invadingForces: 'Gujarat Sultanate (Bahadur Shah)',
+    outcome: 'Gujarat Sultanate victory; second sack of Chittor',
+    outcomeType: 'invader',
+    description: 'Bahadur Shah of Gujarat besieged Chittorgarh while the young Rana Vikramaditya was on the throne. Rani Karnavati sent a rakhi to Emperor Humayun seeking aid, but help arrived too late. A second jauhar was performed before the fort fell.',
+    historicalSignificance: 'Demonstrated the vulnerability of even Chittor when Rajput factions were divided, and set the stage for Udai Singh\'s eventual founding of Udaipur as a safer Mewar capital.',
+    keyFigures: [
+      { name: 'Rani Karnavati', role: 'indian', description: 'Regent queen of Mewar who performed jauhar with the women of Chittor rather than face capture.' },
+      { name: 'Vikramaditya Singh', role: 'indian', description: 'Young Rana of Mewar whose reign was overshadowed by court intrigue and external invasion.' },
+      { name: 'Bahadur Shah', role: 'invader', description: 'Sultan of Gujarat who captured Chittor and carried off its legendary bounty.' }
+    ],
+    aftermath: 'Bahadur Shah plundered Chittorgarh and withdrew. Udai Singh, who had been hidden away for safety, would later rebuild Mewar power from the new capital at Udaipur.',
+    weaponsUsed: ['Gujarat artillery', 'Siege trenches', 'Rajput garrison archers', 'Fort bastion defenses'],
+    monumentName: 'Chittorgarh Fort & Rani Karnavati Memorial Sites'
+  },
 
   // --- MUGHALS ---
   {
@@ -231,6 +300,121 @@ export const BATTLES_DATA: Battle[] = [
     weaponsUsed: ['Sword of Mewar', 'Spears', 'Bhil tribal poisoned bowmen', 'Guerrilla high-altitude ambush'],
     monumentName: 'Chetak Memorial & Maharana Pratap Museum, Haldighati',
     readMoreUrl: 'https://en.wikipedia.org/wiki/Battle_of_Haldighati'
+  },
+  {
+    id: 'siege_of_chittorgarh_1568',
+    name: 'Siege of Chittorgarh (1567–68)',
+    year: 1568,
+    category: 'mughals',
+    location: 'Chittorgarh Fort, Rajasthan',
+    lat: 24.8895,
+    lon: 74.6255,
+    indianForces: 'Kingdom of Mewar Garrison (Jaimal & Patta)',
+    invadingForces: 'Mughal Imperial Army (Akbar)',
+    outcome: 'Mughal victory; third sack of Chittor',
+    outcomeType: 'invader',
+    description: 'Akbar personally led a massive four-month siege of Chittorgarh after Rana Udai Singh refused imperial vassalage and retreated to the hills. Teenage heroes Jaimal of Bednore and Patta of Kelwa commanded the doomed garrison until both were killed by Mughal marksmen.',
+    historicalSignificance: 'The most devastating fall of Chittor in Mughal history. Akbar ordered a general massacre after capture, and the third jauhar at Chittorgarh cemented the fort as the supreme symbol of Rajput sacrifice.',
+    keyFigures: [
+      { name: 'Jaimal Rathore', role: 'indian', description: 'The valiant commander of the Chittor garrison who directed defenses until struck down by a Mughal musket ball.' },
+      { name: 'Patta Sisodia', role: 'indian', description: 'A sixteen-year-old warrior who fought alongside Jaimal and died defending the fort ramparts.' },
+      { name: 'Akbar', role: 'invader', description: 'Mughal emperor who camped at the siege for months, determined to break Mewar\'s independence.' }
+    ],
+    aftermath: 'Chittorgarh was annexed and renamed "Khizrabad." Udai Singh consolidated power from Udaipur and Kumbhalgarh, keeping Mewar\'s resistance alive despite losing its ancient capital.',
+    weaponsUsed: ['Mughal siege cannons', 'Matchlock muskets', 'Mining operations', 'Rajput tower defenses'],
+    monumentName: 'Chittorgarh Fort, Jaimal-Patta Palaces & Victory Tower',
+    readMoreUrl: 'https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1567%E2%80%931568)'
+  },
+  {
+    id: 'siege_of_kumbhalgarh_1568',
+    name: 'Siege of Kumbhalgarh',
+    year: 1568,
+    category: 'mughals',
+    location: 'Kumbhalgarh Fort, Rajsamand, Rajasthan',
+    lat: 25.1528,
+    lon: 73.5872,
+    indianForces: 'Kingdom of Mewar (Rana Udai Singh II & garrison)',
+    invadingForces: 'Mughal Imperial Army (Akbar & Shahbaz Khan)',
+    outcome: 'Mughal victory after prolonged siege',
+    outcomeType: 'invader',
+    description: 'Following the fall of Chittorgarh, Akbar turned to Kumbhalgarh — the birthplace of Maharana Pratap and one of the most formidable hill forts in India, protected by a 36-kilometer wall. Mughal forces invested the fortress for months before it finally capitulated.',
+    historicalSignificance: 'Showcased both the engineering marvel of Kumbhalgarh\'s defenses and the limits of Mughal siege power against Rajasthan\'s mountain fortresses, even when victory eventually came.',
+    keyFigures: [
+      { name: 'Rana Udai Singh II', role: 'indian', description: 'Ruler of Mewar who had relocated his court to Kumbhalgarh and Udaipur before the siege.' },
+      { name: 'Shahbaz Khan', role: 'invader', description: 'Mughal commander who directed the grinding siege operations at Kumbhalgarh.' },
+      { name: 'Akbar', role: 'invader', description: 'Mughal emperor pursuing a systematic campaign to subjugate all of Rajputana.' }
+    ],
+    aftermath: 'Kumbhalgarh fell but Udai Singh and the young Pratap escaped to the Aravalli hills. The fort would later be recaptured by Maharana Pratap during his guerrilla campaigns.',
+    weaponsUsed: ['Heavy siege artillery', 'Fort wall scaling', 'Aravalli terrain blockades', 'Garrison longbows'],
+    monumentName: 'Kumbhalgarh Fort & Great Wall of Mewar',
+    readMoreUrl: 'https://en.wikipedia.org/wiki/Kumbhalgarh'
+  },
+  {
+    id: 'battle_of_dewair_1582',
+    name: 'Battle of Dewair',
+    year: 1582,
+    category: 'mughals',
+    location: 'Dewair, near Kumbhalgarh, Rajasthan',
+    lat: 25.2100,
+    lon: 73.5200,
+    indianForces: 'Kingdom of Mewar (Maharana Pratap)',
+    invadingForces: 'Mughal Imperial Army (Mughal jagirdars of Mewar region)',
+    outcome: 'Decisive Mewar victory',
+    outcomeType: 'indian',
+    description: 'Six years after Haldighati, Maharana Pratap launched a surprise offensive against Mughal forces camped at Dewair near Kumbhalgarh. His lightning attack routed the imperial garrisons and triggered the collapse of Mughal authority across much of Mewar.',
+    historicalSignificance: 'The turning point of Pratap\'s guerrilla war. Dewair proved that Haldighati had not broken Mewar, and Pratap went on to recapture Kumbhalgarh and dozens of other forts.',
+    keyFigures: [
+      { name: 'Maharana Pratap', role: 'indian', description: 'The indomitable Rana of Mewar who transformed guerrilla resistance into open battlefield victory.' },
+      { name: 'Mughal Jagirdars', role: 'invader', description: 'Imperial officers administering conquered Mewar territories who were caught unprepared by Pratap\'s offensive.' }
+    ],
+    aftermath: 'Pratap recaptured Kumbhalgarh, Gogunda, and much of western Mewar. Mughal control over Rajputana was reduced to a few isolated outposts until renewed campaigns under Shah Jahan.',
+    weaponsUsed: ['Guerrilla cavalry raids', 'Aravalli ambush tactics', 'Rajput lances', 'Light cavalry sabres'],
+    monumentName: 'Dewair Battlefield & Kumbhalgarh Fort Vicinity'
+  },
+  {
+    id: 'battle_of_bundi_1579',
+    name: 'Battle of Bundi',
+    year: 1579,
+    category: 'mughals',
+    location: 'Bundi, Rajasthan',
+    lat: 25.4385,
+    lon: 75.6440,
+    indianForces: 'Kingdom of Mewar (Maharana Pratap & allies)',
+    invadingForces: 'Mughal-Bundi Coalition (Rao Bhoj Singh Hada & Mughal contingents)',
+    outcome: 'Mughal coalition victory; Mewar forces repulsed',
+    outcomeType: 'invader',
+    description: 'Maharana Pratap attempted to break the Mughal ring around Mewar by striking toward Bundi, but Rao Bhoj Singh of the Hada Rajputs — a Mughal ally — blocked his advance with imperial reinforcements. The clash near Taragarh Fort tested Pratap\'s ability to sustain offensive operations.',
+    historicalSignificance: 'Illustrated how Akbar\'s Rajput alliance policy divided Rajputana, with Bundi and Amber fighting alongside the Mughals while Mewar stood alone in defiance.',
+    keyFigures: [
+      { name: 'Maharana Pratap', role: 'indian', description: 'Rana of Mewar seeking to expand his guerrilla war beyond the Aravalli heartland.' },
+      { name: 'Rao Bhoj Singh Hada', role: 'invader', description: 'Ruler of Bundi who served as a key Mughal ally and blocked Mewar\'s southern advance.' },
+      { name: 'Akbar', role: 'invader', description: 'Mughal emperor whose divide-and-rule Rajput policy kept Mewar isolated from neighboring kingdoms.' }
+    ],
+    aftermath: 'Pratap withdrew to the hills to regroup. The setback delayed but did not end his campaign, culminating in the decisive victory at Dewair three years later.',
+    weaponsUsed: ['Rajput cavalry charges', 'Hada fort archers', 'Mughal matchlock infantry', 'Hill pass defenses'],
+    monumentName: 'Taragarh Fort, Bundi'
+  },
+  {
+    id: 'siege_of_ranthambore_1568',
+    name: 'Siege of Ranthambore (1568)',
+    year: 1568,
+    category: 'mughals',
+    location: 'Ranthambore Fort, Sawai Madhopur, Rajasthan',
+    lat: 26.0165,
+    lon: 76.3945,
+    indianForces: 'Kingdom of Mewar / Ranthambore (Rao Surjan Singh Hada)',
+    invadingForces: 'Mughal Imperial Army (Akbar)',
+    outcome: 'Peaceful surrender to Mughal authority',
+    outcomeType: 'stalemate',
+    description: 'As part of Akbar\'s grand Rajput campaign, the Mughal army approached Ranthambore held by Rao Surjan Singh. Rather than face destruction like Chittorgarh, Surjan negotiated a surrender in exchange for receiving the kingdom of Bundi as a Mughal jagir.',
+    historicalSignificance: 'Exemplified Akbar\'s diplomatic strategy of co-opting Rajput rulers through honors and jagirs, contrasting sharply with the brutal sieges of Chittor and Kumbhalgarh.',
+    keyFigures: [
+      { name: 'Rao Surjan Singh Hada', role: 'indian', description: 'Ruler of Ranthambore who chose negotiation over annihilation, receiving Bundi in return.' },
+      { name: 'Akbar', role: 'invader', description: 'Mughal emperor who preferred Rajput alliances to endless siege warfare when possible.' }
+    ],
+    aftermath: 'Surjan became a loyal Mughal ally and Bundi emerged as a prominent Rajput state under imperial patronage. Ranthambore passed to the Mughal crown, tightening the noose around independent Mewar.',
+    weaponsUsed: ['Diplomatic negotiations', 'Mughal siege preparations', 'Fort garrison defenses'],
+    monumentName: 'Ranthambore Fort & Bundi Palace Complex'
   },
   {
     id: 'battle_of_saraighat_1671',
