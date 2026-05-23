@@ -1,0 +1,6 @@
+{
+  "name": "Indian Historical Battles Map",
+  "description": "An interactive full-screen map highlighting historical battles fought by Indian kingdoms against Mughals, Turks, and British forces, featuring state boundaries, filters, and detailed sidebar views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
